@@ -1,7 +1,7 @@
 El trabajo se ha planificado y seguido con **GitHub Projects**, en el tablero `El_Guardian_Ivan_tareas` de la organización. El tablero es privado: solo lo ven los miembros de la organización.
 
 - [Tablero del proyecto](https://github.com/orgs/dm2-ethazi/projects/5)
-- [Gráficos (Insights)](https://github.com/orgs/dm2-ethazi/projects/5/insights)
+- [Gráfico Burn up y gráficos de seguimiento (Insights)](https://github.com/orgs/dm2-ethazi/projects/5/insights)
 
 ## Cómo se organizan las tareas
 
@@ -21,9 +21,9 @@ Las tareas se reparten por **sprint**, por **integrante** y por **módulo** (Pyt
 
 El gráfico **Burn up** de Insights muestra el avance del proyecto a lo largo del tiempo: la línea verde es el total de tareas abiertas en el tablero y la línea morada es el número de tareas completadas. Cuando las dos líneas se juntan, todo el trabajo planificado está terminado.
 
-![Gráfico Burn up del proyecto](images/burn-up.png)
+Se puede consultar en [Insights → Burn up](https://github.com/orgs/dm2-ethazi/projects/5/insights).
 
-En la captura, del 12 de noviembre, el tablero tiene **15 tareas** y las 15 están completadas.
+A 12 de noviembre, el tablero tiene **15 tareas** y las 15 están completadas.
 
 ## Gráficos de seguimiento
 
