@@ -39,4 +39,4 @@ Además del Burn up, el tablero tiene cinco gráficos propios para comparar lo p
 
 ## Más información
 
-- La forma de trabajar con ramas, commits y Pull Requests está en [[Flujo de trabajo con Git|Flujo-de-trabajo-con-Git]].
+- La forma de trabajar con ramas, commits y Pull Requests está en [[Flujo de trabajo con Git|Anexo-Flujo-de-trabajo-con-Git]].

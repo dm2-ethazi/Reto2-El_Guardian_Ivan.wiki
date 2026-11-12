@@ -69,7 +69,7 @@ git config --get core.hooksPath
 
 ## Organización de tareas
 
-Las tareas se organizan en **GitHub Projects**, con una Issue por funcionalidad. El tablero, sus estados y los gráficos de seguimiento están en [[Planificación y seguimiento|Planificación-y-seguimiento]].
+Las tareas se organizan en **GitHub Projects**, con una Issue por funcionalidad. El tablero, sus estados y los gráficos de seguimiento están en [[Planificación y seguimiento|Anexo-Planificación-y-seguimiento]].
 
 ## Versiones
 
